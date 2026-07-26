@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: scholarships-site
+    env: static
+    buildCommand: ''
+    staticPublishPath: '.'
+    healthCheckPath: '/'
+    healthCheckInterval: 30
+    healthCheckTimeout: 10
