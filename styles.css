@@ -1,0 +1,387 @@
+/* ── ForgeAI enhancement layer (loads after the original styles) ── */
+/* ==========================================================================
+   GIKI PREMIUM ELEVATION STYLESHEET
+   Design Theme: Academic, Prestigious, Modern, Dignified, Welcoming
+   ========================================================================== */
+
+/* @import premium fonts to support cohesive font pairing */
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,700;1,700&family=Montserrat:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Design Brief Palette */
+  --bg: #19204c;
+  --surface: #1f2937;
+  --surface-2: #abb8c3;
+  --text: #ffffff;
+  --muted: #abb8c3;
+  --primary: #1e3a8a;
+  --primary-hover: #2c488c;
+  --secondary: #cf2e2e;
+  --accent: #f78da7;
+  --border: #24427c;
+  
+  /* Academic Font Stacks */
+  --font-heading: "EB Garamond", Georgia, serif;
+  --font-body: "Montserrat", Helvetica, Arial, sans-serif;
+}
+
+/* ==========================================================================
+   1. GLOBAL REFINEMENTS & BASE OVERRIDES
+   ========================================================================== */
+
+body.kingster-body,
+body.gdlr-core-body {line-height: 1.6 !important;
+  -webkit-font-smoothing: antialiased}
+
+
+/* Base Typographical Scale with Fluid clamp() */
+h1, h2, h3, h4, h5, h6,
+.kingster-title-font,
+.gdlr-core-title-item-title {font-weight: 700 !important;
+  letter-spacing: -0.02em !important}
+
+
+h1, .kingster-page-title {font-size: clamp(2.7rem, 5vw, 4.2rem) !important;
+  line-height: 1.1 !important}
+
+
+h2, .gdlr-core-title-item-title {font-size: clamp(1.7rem, 3vw, 2.4rem) !important;
+  line-height: 1.15 !important}
+
+
+h3 {font-size: clamp(1.3rem, 2vw, 1.8rem) !important;
+  line-height: 1.2 !important;
+  font-weight: 500 !important}
+
+
+p, .gdlr-core-p, body {font-size: clamp(1.01rem, 1.1vw, 1.18rem) !important;
+  font-weight: 400 !important}
+
+
+/* Micro-interactions & Global Transitions */
+a, 
+button, 
+.gdlr-core-button,
+.sf-menu a,
+input[type="submit"] {transition: all 180ms cubic-bezier(0.4, 0, 0.2, 1) !important}
+
+
+a:focus-visible,
+button:focus-visible {outline: 2px solid var(--accent) !important;
+  outline-offset: 4px}
+
+
+/* ==========================================================================
+   2. HEADER, NAVIGATION & TOP BAR
+   ========================================================================== */
+
+.kingster-top-bar {border-bottom: 1px solid var(--border) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px)}
+
+
+.kingster-header-background,
+.kingster-mobile-header {backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important}
+
+
+/* Dropdown Menu & Navigation Elements */
+.sf-menu > li > a {font-weight: 500 !important;
+  font-size: 0.95rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.05em}
+
+
+/* Luxury drop shadows & borders on submenus */
+.sf-menu .sub-menu {border: 1px solid var(--border) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+  padding: 10px 0 !important}
+
+
+.sf-menu .sub-menu a {font-size: 0.9rem !important;
+  padding: 10px 20px !important}
+
+
+/* ==========================================================================
+   3. HERO ACCENTS & VALUE PROPOSITIONS
+   ========================================================================== */
+
+/* Full bleed hero enhancement with a deep gradient overlay */
+.kingster-body-outer-wrapper {background-attachment: fixed}
+
+
+/* Motif 4: Hero Accent Ribbon motif in --secondary (#cf2e2e) with drop shadow hint */
+.gdlr-core-title-item-title::after,
+.kingster-page-title-wrap::after {margin-top: 15px;
+  border-radius: 2px;
+  box-shadow: 0 4px 10px rgba(207, 46, 46, 0.4)}
+
+
+/* ==========================================================================
+   4. MOTIF 2: CARD STYLES & LAYOUT ELEMENTS
+   ========================================================================== */
+
+/* Modern, softened rectangle cards with thin --border, slight shadow and colored top-border */
+.gdlr-core-feature-box,
+.gdlr-core-portfolio-grid,
+.gdlr-core-blog-grid,
+.tribe-events-calendar-list__event-row,
+.kingster-lp-course-grid {border-radius: 12px !important;
+  border: 1px solid var(--border) !important;
+  border-top: 4px solid var(--primary) !important;
+  padding: clamp(20px, 4vw, 32px) !important;
+  box-shadow: 0 10px 30px rgba(10, 15, 30, 0.3) !important;
+  transition: transform 220ms cubic-bezier(0.34, 1.56, 0.64, 1), 
+              box-shadow 220ms ease, 
+              border-color 220ms ease !important}
+
+
+/* Hover feedback: gentle lift & accent border glow */
+.gdlr-core-feature-box:hover,
+.gdlr-core-portfolio-grid:hover,
+.gdlr-core-blog-grid:hover {transform: translateY(-6px) !important;
+  border-color: rgba(247, 141, 167, 0.4) !important;
+  box-shadow: 0 20px 40px rgba(10, 15, 30, 0.5), 
+              0 0 15px rgba(30, 58, 138, 0.2) !important}
+
+
+/* ==========================================================================
+   5. MOTIF 3: PILL-SHAPED HIGH-CONTRAST BUTTONS
+   ========================================================================== */
+
+/* Stately pill-shaped buttons, white text on primary with elegant micro-interactions */
+.gdlr-core-button,
+.gdlr-core-button-shortcode,
+.kingster-button,
+input[type="submit"],
+button {font-weight: 500 !important;
+  font-size: 0.95rem !important;
+  letter-spacing: 0.05em !important;
+  padding: 14px 28px !important;
+  border-radius: 50px !important; /* Perfect pill-shape */
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 4px 15px rgba(30, 58, 138, 0.3) !important;
+  cursor: pointer}
+
+
+.gdlr-core-button:hover,
+.gdlr-core-button-shortcode:hover,
+.kingster-button:hover,
+input[type="submit"]:hover {box-shadow: 0 6px 20px rgba(30, 58, 138, 0.5) !important;
+  transform: translateY(-2px)}
+
+
+/* Unique Motif 3: Accent underline trace effect on hover */
+.gdlr-core-button::after,
+.kingster-button::after {transition: width 200ms ease, left 200ms ease}
+
+
+/* ==========================================================================
+   6. MOTIF 5: SECTION DIVIDERS WITH MINI ICONOGRAPHY
+   ========================================================================== */
+
+.gdlr-core-divider-item {border-color: var(--border) !important;
+  opacity: 0.6;
+  margin: 48px 0 !important}
+
+
+/* Custom separator line with center marker representation */
+.gdlr-core-divider-line::after {transform: translate(-50%, -50%);
+  padding: 0 15px;
+  font-size: 14px}
+
+
+/* ==========================================================================
+   7. IMAGES, VIDEOS & MEDIA HANDLING
+   ========================================================================== */
+
+img {object-fit: cover;
+  border-radius: 8px;
+  transition: transform 300ms ease}
+
+
+/* Responsive video wrapper elevation */
+iframe, video {border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4)}
+
+
+/* ==========================================================================
+   8. FOOTER ELEVATION
+   ========================================================================== */
+
+footer, .kingster-footer-wrapper {border-top: 3px solid var(--primary) !important;
+  padding-top: clamp(60px, 8vw, 96px) !important;
+  padding-bottom: clamp(40px, 6vw, 64px) !important}
+
+
+footer a:hover {text-decoration: none !important}
+
+
+footer .kingster-widget-title {margin-bottom: 24px !important}
+
+
+/* ==========================================================================
+   9. RESPONSIVE FIXES (Horizontal Overflow Protection)
+   ========================================================================== */
+
+@media (max-width: 768px) {
+  .kingster-body-outer-wrapper {
+    overflow-x: hidden !important;
+  }
+  
+  .kingster-logo {
+    max-width: 220px !important;
+  }
+}
+
+
+/* Scroll reveal (additive — never hides content if JS fails) */
+.fa-reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.fa-in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){.fa-reveal{opacity:1;transform:none;transition:none}}
+
+/* ── Final deterministic fixes (win over generated CSS) ── */
+.gradient-text, .text-gradient { background-image: linear-gradient(100deg, var(--primary, #6d5efb), var(--accent, #22d3ee)); }
+.gradient-text, .text-gradient {
+  -webkit-background-clip: text !important; background-clip: text !important;
+  -webkit-text-fill-color: transparent !important; color: transparent !important;
+  padding: 0 !important; box-shadow: none !important; border-radius: 0 !important;
+}
+
+/* ── Claude QA polish ── */
+/* --- Polish Additions: reuse existing theme variables only --- */
+
+/* Smooth global transitions for interactive elements */
+a,
+button,
+input,
+textarea,
+select,
+.btn,
+[class*="card"] {
+  transition: color 0.2s ease, background-color 0.2s ease,
+    border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+/* Refined focus states for accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+.btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px rgba(247, 141, 167, 0.25);
+}
+
+/* Elevated shadow rhythm for surfaces/cards */
+.surface,
+[class*="card"],
+[class*="panel"] {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15), 0 8px 24px rgba(0, 0, 0, 0.25);
+  border-radius: 0.75rem;
+}
+
+[class*="card"]:hover,
+[class*="panel"]:hover {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2), 0 12px 32px rgba(0, 0, 0, 0.3);
+  transform: translateY(-2px);
+}
+
+/* Button hover/active refinement using existing palette */
+.btn,
+button {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.btn:hover,
+button:hover {
+  background-color: var(--primary-hover);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.btn:active,
+button:active {
+  transform: translateY(1px);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Consistent vertical spacing rhythm */
+main > * + *,
+section + section,
+.stack > * + * {
+  margin-top: 1.5rem;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin-bottom: 0.75rem;
+  line-height: 1.25;
+}
+
+p + p {
+  margin-top: 1rem;
+}
+
+/* Subtle border refinement on inputs */
+input,
+textarea,
+select {
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--accent);
+}
+
+/* Divider refinement */
+hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 2rem 0;
+}
+
+/* Link hover polish */
+a {
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  main > * + *,
+  section + section,
+  .stack > * + * {
+    margin-top: 1rem;
+  }
+
+  [class*="card"],
+  [class*="panel"] {
+    border-radius: 0.5rem;
+  }
+
+  h1 {
+    line-height: 1.2;
+  }
+}
+
+@media (max-width: 480px) {
+  .btn,
+  button {
+    width: 100%;
+  }
+}
